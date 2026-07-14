@@ -1,0 +1,5 @@
+# Runs entirely on the Python standard library — no dependencies required.
+# The flakiness score is a transparent heuristic; no ML library needed.
+anthropic>=0.40.0   # optional: only for a natural-language summary
+pytest>=7.0
+# scikit-learn>=1.0  # optional: if you want to train a classifier (see README)
